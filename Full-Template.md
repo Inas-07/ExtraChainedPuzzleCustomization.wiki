@@ -1,8 +1,21 @@
 ```
 {
   "MainLevelLayout": 0, // make sure you specify the correct id
+
+  // There're 2 types of puzzles you can override: CP_Bioscan_Core, CP_Cluster_Core
+  // CP_Bioscan_Core: the actual scan, including: 
+  //     -> single scan, 
+  //     -> child scan of a cluster scan, 
+  //     -> T-Scan.
+
+  // CP_Cluster_Core: refers to the cluster position, from which child puzzles extend.
+  //     -> changing position of CP_Cluster_Core would change the clustering position.
+
   "Puzzles": [
     {
+      // The `PuzzleOverrideIndex`, specifies which puzzles to override.
+      // Check the Bep Logs to find the index.
+      // Puzzle index starts from 1, which means "Index": 0 here doesn't specify any of the puzzles.
       "Index": 0,
       "Position": {
         "x": 0,
