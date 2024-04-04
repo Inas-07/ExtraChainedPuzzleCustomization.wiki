@@ -1,5 +1,5 @@
 To do this: 
-* Use the CConsole (press F2), or Unity Explorer to find you desired position / rotation for this scan.
+* Use CConsole (press F2), or Unity Explorer to find you desired position / rotation for this scan.
 * Change the field accordingly, for example:
 ```
 {
