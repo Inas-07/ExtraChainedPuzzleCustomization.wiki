@@ -14,7 +14,6 @@
   "Puzzles": [
     {
       // The `PuzzleOverrideIndex`, specifies which puzzles to override.
-      // Check the Bep Logs to find the index.
       // Puzzle index starts from 1, which means "Index": 0 here doesn't specify any of the puzzles.
       // To find the corresponding index for a scan: drop into your level, 
       // and when the elevator drop is completely done, check your BepInEx console.
