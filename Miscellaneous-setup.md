@@ -1,4 +1,4 @@
-In addition, the following field serves for further scan customizability:
+In addition, the following fields serve for further customizability:
 
 ## Hide spline for a scan:
 If you want to hide spline for a scan, like, a "CLASS I S ALARM", which has only 1 bioscan, simply set `HideSpline` to `true`:
