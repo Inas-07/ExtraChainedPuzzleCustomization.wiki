@@ -1,5 +1,7 @@
 When the scan you're configuring is on-going, this plugin provide you 3 different means to execute warden events at desired moment.
 
+NOTE: `AWO` events are also supported.
+
 ## 1. Execute events when the scan is done - by setting `EventsOnPuzzleSolved`:
 ```
 "EventsOnPuzzleSolved": [
