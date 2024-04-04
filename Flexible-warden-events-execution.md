@@ -2,7 +2,7 @@ When the scan you're configuring is on-going, this plugin provide you 3 differen
 
 NOTE: `AWO` events are also supported.
 
-## 1. Execute events when the scan is done - by setting `EventsOnPuzzleSolved`:
+## 1. Execute events when the scan is done:
 ```
 "EventsOnPuzzleSolved": [
    {
