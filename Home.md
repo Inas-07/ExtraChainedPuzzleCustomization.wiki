@@ -13,7 +13,8 @@ This is the wiki page of `ExtraChainedPuzzleCustomization`.
  - Execute warden events when reached certain progress.
 
 You can find the full template on your right-hand side. 
-However, the template could be overcomplicated for configuring a single scan. Feel free to drop unwanted field to make your config file more compact.
+
+However, the template could be overcomplicated for configuring a single scan. _Feel free to drop unwanted field_ to make your config file more compact.
 
 # Usage Note:
 * Puzzle Override data location: `BepInEx\plugins\YOUR_RUNDOWN\Custom\ScanPositionOverrides`
