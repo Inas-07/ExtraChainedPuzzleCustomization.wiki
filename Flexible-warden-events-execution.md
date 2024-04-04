@@ -1,6 +1,6 @@
 When the scan you're configuring is on-going, this plugin provide you 3 different means to execute warden events at desired moment.
 
-1. Execute events when the scan is done - by setting `EventsOnPuzzleSolved`:
+## 1. Execute events when the scan is done - by setting `EventsOnPuzzleSolved`:
 ```
 "EventsOnPuzzleSolved": [
    {
@@ -10,7 +10,7 @@ When the scan you're configuring is on-going, this plugin provide you 3 differen
 ]
 ```
 
-2. Execute events when a bioscan reaches certain progress:
+## 2. Execute events when a bioscan reaches certain progress:
 ```
 "EventsOnBioscanProgress": [
   {
@@ -29,7 +29,7 @@ When the scan you're configuring is on-going, this plugin provide you 3 differen
 Things to NOTE: `Progress` should be a field that lies between `0` (exclusive) and `1` (exclusive).
 In the template, `Progress` is set to `-1.0`, which is an invalid value and won't take any effect. 
 
-3. Execute events when certain number of children bioscan (of a cluster scan) is completed:
+## 3. Execute events when certain number of children bioscan (of a cluster scan) is completed:
 ```
 "EventsOnClusterProgress": [
   {
