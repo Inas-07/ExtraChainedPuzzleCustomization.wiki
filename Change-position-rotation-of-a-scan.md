@@ -10,4 +10,3 @@ To do this:
       },
 }
 ```
-* If you don't want to change position / rotation, remove the "Position" and "Rotation" here, or simply left all "x", "y", "z" value to 0
