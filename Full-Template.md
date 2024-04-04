@@ -1,6 +1,6 @@
 ```
 {
-  "MainLevelLayout": 0,
+  "MainLevelLayout": 0, // make sure you specify the correct id
   "Puzzles": [
     {
       "Index": 0,
