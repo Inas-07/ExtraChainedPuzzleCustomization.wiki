@@ -2,6 +2,8 @@ To do this, you'll need to configure the field `TPositions` - add world coordina
 
 Also, don't forget to set `Position` to the starting point (i.e. the first point of `TPositions`) of the T-scan path.
 
+There's no limit on the maximum number of traveling points.
+
 Example setup:
 ```
 "Position": {
