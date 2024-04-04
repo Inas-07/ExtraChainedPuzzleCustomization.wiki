@@ -1,4 +1,3 @@
-
 This is the wiki page of `ExtraChainedPuzzleCustomization`. 
 
 # Feature:
