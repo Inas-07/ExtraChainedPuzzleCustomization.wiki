@@ -16,6 +16,6 @@ You can find the full template on your right-hand side.
 However, the template could be overcomplicated for configuring a single scan. Feel free to drop unwanted field to make your config file more compact.
 
 # Usage Note:
-* Puzzle Override data l* ocation: `BepInEx\plugins\YOUR_RUNDOWN\Custom\ScanPositionOverrides`
+* Puzzle Override data location: `BepInEx\plugins\YOUR_RUNDOWN\Custom\ScanPositionOverrides`
 * Restart is NOT required in most cases to reload the Puzzle Override data. View the BepInEx log to confirm the change being applied.
 * Since level layout, number of chained puzzles in the level may vary before level design being finalized, it's recommended that you deem overriding scan positions as one of the last steps of finalizing your level.
