@@ -24,7 +24,7 @@ Example setup:
 ]
 ``` 
 
-It is also possible to configure moving speed (velocity) of the T-scan, by setting `TMoveSpeedMulti` to a positive value:
+It is also possible to configure moving speed (velocity) of the T-scan, by setting `TMoveSpeedMulti` to a _positive value_:
 ```
 "TMoveSpeedMulti": 0.5, // the T-scan will move slower by a factor of 0.5
 ```
