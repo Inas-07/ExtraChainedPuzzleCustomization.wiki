@@ -34,6 +34,7 @@
         "y": 0,
         "z": 0
       },
+      "PrevPosOverrideIndex": 0,
       "ConcurrentCluster": false,
       "TMoveSpeedMulti": -1,
       "EventsOnBioscanProgress": [
