@@ -18,7 +18,7 @@ Here's a reference usage video:
 https://github.com/Inas-07/ExtraChainedPuzzleCustomization/pull/1
 
 To achieve the effect in the video, there're 2 means:
-1. Specify `PrevPosOverride` to the desired starting position, for example:
+### 1. Specify `PrevPosOverride` to the desired starting position, for example:
 
 ```
 "PrevPosOverride": {
@@ -32,9 +32,7 @@ By this means, the spline will always start from the given position.
 
 Note: the position should be close enough to a point on the nav-mesh (i.e. ground)
 
-
-
-2. Specify `PrevPosOverrideIndex` to `puzzleOverrideIndex` of another scan.
+### 2. Specify `PrevPosOverrideIndex` to `puzzleOverrideIndex` of another scan.
 Like:
 ```
 "PrevPosOverrideIndex": 26
