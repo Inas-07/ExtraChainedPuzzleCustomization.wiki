@@ -29,6 +29,7 @@ To achieve the effect in the video, there're 2 means:
 ```
 
 By this means, the spline will always start from the given position.
+
 Note: the position should be close enough to a point on the nav-mesh (i.e. ground)
 
 
@@ -39,6 +40,7 @@ Like:
 ```
 
 By this means, the spline will always start from the position of the given scan.
+
 NOTE: due to an implementation design issue, `PrevPosOverrideIndex` must be _less_ than `puzzleOverrideIndex` of current scan.
 
 For example, the following setup won't work:
