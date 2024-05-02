@@ -1,4 +1,4 @@
-When the scan you're configuring is on-going, this plugin provide you 3 different means to execute warden events at desired moment.
+This plugin provide you 3 different means to execute warden events at desired moment.
 
 NOTE: `AWO` events are also supported.
 
